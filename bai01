@@ -1,0 +1,8 @@
+Do độ ưu tiên toán tử: AND được ưu tiên trước OR
+Quận 1 HOẶC (Quận 3 VÀ rating > 4.0)
+Mọi nhà hàng ở Quận 1 đều bị lấy ra mà không cần  đến rating
+
+SQL
+SELECT restaurant_name, address, rating
+FROM Restaurants
+WHERE (district = 'Quận 1' OR district = 'Quận 3') AND rating > 4.0;
